@@ -1,0 +1,1 @@
+[Shortcut CLI](https://github.com/MrFrydae/Shortcut-CLI/wiki/Home) · [Command reference](https://github.com/MrFrydae/Shortcut-CLI/wiki/Command-Reference) · [Troubleshooting](https://github.com/MrFrydae/Shortcut-CLI/wiki/Troubleshooting) · [Releases](https://github.com/MrFrydae/Shortcut-CLI/releases) · [Report an issue](https://github.com/MrFrydae/Shortcut-CLI/issues/new)
